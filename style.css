@@ -1,0 +1,105 @@
+/* ---------- Basic Styling ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ---------- Section ---------- */
+.internships {
+  text-align: center;
+  padding: 50px 20px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.internships h1 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #0a2540;
+}
+
+.internships h1::after {
+  content: "";
+  width: 120px;
+  height: 4px;
+  background: #0077ff;
+  display: block;
+  margin: 10px auto;
+  border-radius: 2px;
+}
+
+/* ---------- Grid Layout ---------- */
+.internship-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  justify-content: center;
+}
+
+/* ---------- Card ---------- */
+.card {
+  background: #fff;
+  padding: 35px 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  border: 1px solid #e0e0e0;
+}
+
+.icon {
+  font-size: 2.8rem;
+  color: #0077ff;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #0a2540;
+  font-weight: 600;
+}
+
+.card ul {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.card ul li {
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+/* ---------- Button ---------- */
+.btn {
+  display: inline-block;
+  background: #0077ff;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background: #005bcc;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .internships h1 {
+    font-size: 2rem;
+  }
+  .card {
+    padding: 25px;
+  }
+}
